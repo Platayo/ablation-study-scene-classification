@@ -1,0 +1,15 @@
+# data, checkpoints and weights stay out of the repository
+data/
+*.npy
+*.npz
+*.pt
+*.pth
+*.db
+models/
+ckpt/
+cache/
+logs/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

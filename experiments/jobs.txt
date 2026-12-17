@@ -1,0 +1,75 @@
+train.py --name ref__resnet18__s42 --seed 42
+train.py --name ref__resnet18__s1 --seed 1
+train.py --name ref__resnet18__s2 --seed 2
+train.py --name residual__plain18__s42 --seed 42 --arch plain18
+train.py --name residual__plain18__s1 --seed 1 --arch plain18
+train.py --name residual__plain18__s2 --seed 2 --arch plain18
+train.py --name aug__none__s42 --seed 42 --aug none
+train.py --name aug__none__s1 --seed 1 --aug none
+train.py --name aug__none__s2 --seed 2 --aug none
+train.py --name aug__cutmix__s42 --seed 42 --aug cutmix
+train.py --name aug__cutmix__s1 --seed 1 --aug cutmix
+train.py --name aug__cutmix__s2 --seed 2 --aug cutmix
+train.py --name aug__mix__s42 --seed 42 --aug mix
+train.py --name aug__mix__s1 --seed 1 --aug mix
+train.py --name aug__mix__s2 --seed 2 --aug mix
+train.py --name sched__constant__s42 --seed 42 --sched constant
+train.py --name sched__constant__s1 --seed 1 --sched constant
+train.py --name sched__constant__s2 --seed 2 --sched constant
+train.py --name sched__step__s42 --seed 42 --sched step
+train.py --name sched__step__s1 --seed 1 --sched step
+train.py --name sched__step__s2 --seed 2 --sched step
+train.py --name lr__0.0125__s42 --seed 42 --lr 0.0125
+train.py --name lr__0.025__s42 --seed 42 --lr 0.025
+train.py --name lr__0.1__s42 --seed 42 --lr 0.1
+train.py --name lr__0.2__s42 --seed 42 --lr 0.2
+train.py --name lr__0.4__s42 --seed 42 --lr 0.4
+train.py --name lr__0.8__s42 --seed 42 --lr 0.8
+train.py --name opt__adam_lr0.0003__s42 --seed 42 --opt adam --lr 0.0003 --wd 0.0005
+train.py --name opt__adam_lr0.001__s42 --seed 42 --opt adam --lr 0.001 --wd 0.0005
+train.py --name opt__adam_lr0.003__s42 --seed 42 --opt adam --lr 0.003 --wd 0.0005
+train.py --name opt__adamw_lr0.0003__s42 --seed 42 --opt adamw --lr 0.0003 --wd 0.05
+train.py --name opt__adamw_lr0.001__s42 --seed 42 --opt adamw --lr 0.001 --wd 0.05
+train.py --name opt__adamw_lr0.003__s42 --seed 42 --opt adamw --lr 0.003 --wd 0.05
+search.py --strategy grid --repeat 0
+search.py --strategy random --repeat 0
+search.py --strategy tpe --repeat 0
+search.py --strategy grid --repeat 1
+search.py --strategy random --repeat 1
+search.py --strategy tpe --repeat 1
+search.py --strategy grid --repeat 2
+search.py --strategy random --repeat 2
+search.py --strategy tpe --repeat 2
+train.py --name residual__resnet34__s42 --seed 42 --arch resnet34
+train.py --name residual__resnet34__s1 --seed 1 --arch resnet34
+train.py --name residual__resnet34__s2 --seed 2 --arch resnet34
+train.py --name residual__plain34__s42 --seed 42 --arch plain34
+train.py --name residual__plain34__s1 --seed 1 --arch plain34
+train.py --name residual__plain34__s2 --seed 2 --arch plain34
+train.py --name sched__onecycle__s42 --seed 42 --sched onecycle
+train.py --name sched__onecycle__s1 --seed 1 --sched onecycle
+train.py --name sched__onecycle__s2 --seed 2 --sched onecycle
+train.py --name lr__0.0125__s1 --seed 1 --lr 0.0125
+train.py --name lr__0.0125__s2 --seed 2 --lr 0.0125
+train.py --name lr__0.025__s1 --seed 1 --lr 0.025
+train.py --name lr__0.025__s2 --seed 2 --lr 0.025
+train.py --name lr__0.1__s1 --seed 1 --lr 0.1
+train.py --name lr__0.1__s2 --seed 2 --lr 0.1
+train.py --name lr__0.2__s1 --seed 1 --lr 0.2
+train.py --name lr__0.2__s2 --seed 2 --lr 0.2
+train.py --name lr__0.4__s1 --seed 1 --lr 0.4
+train.py --name lr__0.4__s2 --seed 2 --lr 0.4
+train.py --name lr__0.8__s1 --seed 1 --lr 0.8
+train.py --name lr__0.8__s2 --seed 2 --lr 0.8
+train.py --name opt__adam_lr0.0003__s1 --seed 1 --opt adam --lr 0.0003 --wd 0.0005
+train.py --name opt__adam_lr0.0003__s2 --seed 2 --opt adam --lr 0.0003 --wd 0.0005
+train.py --name opt__adam_lr0.001__s1 --seed 1 --opt adam --lr 0.001 --wd 0.0005
+train.py --name opt__adam_lr0.001__s2 --seed 2 --opt adam --lr 0.001 --wd 0.0005
+train.py --name opt__adam_lr0.003__s1 --seed 1 --opt adam --lr 0.003 --wd 0.0005
+train.py --name opt__adam_lr0.003__s2 --seed 2 --opt adam --lr 0.003 --wd 0.0005
+train.py --name opt__adamw_lr0.0003__s1 --seed 1 --opt adamw --lr 0.0003 --wd 0.05
+train.py --name opt__adamw_lr0.0003__s2 --seed 2 --opt adamw --lr 0.0003 --wd 0.05
+train.py --name opt__adamw_lr0.001__s1 --seed 1 --opt adamw --lr 0.001 --wd 0.05
+train.py --name opt__adamw_lr0.001__s2 --seed 2 --opt adamw --lr 0.001 --wd 0.05
+train.py --name opt__adamw_lr0.003__s1 --seed 1 --opt adamw --lr 0.003 --wd 0.05
+train.py --name opt__adamw_lr0.003__s2 --seed 2 --opt adamw --lr 0.003 --wd 0.05
